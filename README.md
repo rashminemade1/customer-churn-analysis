@@ -29,4 +29,4 @@ The model is tuned for recall: it catches about 79% of customers who will leave,
 - Investigate fiber optic service quality and pricing.
 
 ## Live dashboard
-[add your Streamlit link]
+[https://customer-churn-analysis-zrjtqse4xzf7r4768swrpr.streamlit.app/]
